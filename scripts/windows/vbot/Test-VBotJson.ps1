@@ -2,7 +2,7 @@
 param(
     [Parameter()]
     [ValidateNotNullOrEmpty()]
-    [string]$ProfilePath = "C:\Users\Samurai\AppData\Roaming\marolaot\marolaot\marolaot\bot\vBot_4.8"
+    [string]$ProfilePath = "$env:APPDATA\marolaot\marolaot\marolaot\bot\vBot_4.8"
 )
 
 Set-StrictMode -Version Latest

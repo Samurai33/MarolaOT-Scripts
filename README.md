@@ -1,20 +1,50 @@
 <div align="center">
-  <img src="https://i.ibb.co/60sNKnZ8/Chat-GPT-Image-14-de-jul-de-2026-22-56-59.jpg" alt="MarolaOT Scripts" width="760">
 
-  # MarolaOT Scripts
+<img src="assets/marolaot-scripts.svg" alt="MarolaOT Scripts" width="760">
 
-  **Automação reproduzível, diagnóstico e manutenção segura para MarolaOT, OTClient e vBot 4.8.**
+# MarolaOT Scripts
 
-  [![PowerShell Analysis](https://github.com/Samurai33/MarolaOT-Scripts/actions/workflows/powershell-lint.yml/badge.svg?branch=main)](https://github.com/Samurai33/MarolaOT-Scripts/actions/workflows/powershell-lint.yml)
-  [![Validate JSON](https://github.com/Samurai33/MarolaOT-Scripts/actions/workflows/validate-json.yml/badge.svg?branch=main)](https://github.com/Samurai33/MarolaOT-Scripts/actions/workflows/validate-json.yml)
-  [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](LICENSE)
-  [![vBot](https://img.shields.io/badge/vBot-4.8-5c2d91.svg?logo=lua&logoColor=white)](https://github.com/OTCv8/otclientv8)
-  [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE.svg?logo=powershell&logoColor=white)](scripts/windows/vbot)
-  [![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg?logo=windows&logoColor=white)](#compatibilidade)
-  [![Safety](https://img.shields.io/badge/safety-backup%20%7C%20rollback%20%7C%20bots%20off-0f766e.svg)](SECURITY.md)
+### Automação reproduzível, diagnóstico e manutenção segura para MarolaOT, OTClient e vBot 4.8
 
-  [Documentação](docs/) · [Catálogo](docs/CATALOG.md) · [Prioridades](docs/PRIORITY_BLOCKS.md) · [Fontes](docs/research/SOURCE_REGISTRY.md) · [Segurança](SECURITY.md) · [Contribuição](CONTRIBUTING.md)
+Instalação versionada, validação antes de abrir o cliente, backup antes de qualquer gravação e rollback
+sem improviso. Bots sempre terminam desligados.
+
+[![Website](https://img.shields.io/badge/n3xus.dev-0B1220?style=for-the-badge&logo=googlechrome&logoColor=14B8A6)](https://n3xus.dev)
+[![Catálogo](https://img.shields.io/badge/cat%C3%A1logo-hunts%20%26%20quests-8B5CF6?style=for-the-badge&logo=bookstack&logoColor=white)](docs/CATALOG.md)
+[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
+
+[![PowerShell Analysis](https://github.com/Samurai33/MarolaOT-Scripts/actions/workflows/powershell-lint.yml/badge.svg?branch=main)](https://github.com/Samurai33/MarolaOT-Scripts/actions/workflows/powershell-lint.yml)
+[![Validate JSON](https://github.com/Samurai33/MarolaOT-Scripts/actions/workflows/validate-json.yml/badge.svg?branch=main)](https://github.com/Samurai33/MarolaOT-Scripts/actions/workflows/validate-json.yml)
+[![vBot](https://img.shields.io/badge/vBot-4.8-5C2D91?style=flat-square&logo=lua&logoColor=white)](https://github.com/OTCv8/otclientv8)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=flat-square&logo=powershell&logoColor=white)](scripts/windows/vbot)
+[![Platform](https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square&logo=windows&logoColor=white)](#uso-rápido)
+[![Safety](https://img.shields.io/badge/safety-backup%20%C2%B7%20rollback%20%C2%B7%20bots%20off-0F766E?style=flat-square)](SECURITY.md)
+
 </div>
+
+---
+
+## Índice
+
+- [Sobre o projeto](#sobre-o-projeto)
+- [Estado atual](#estado-atual)
+- [O que está incluído](#o-que-está-incluído)
+- [O que o projeto não faz](#o-que-o-projeto-não-faz)
+- [Pipeline de portabilidade](#pipeline-de-portabilidade)
+- [Modelo de maturidade](#modelo-de-maturidade)
+- [Pacote de referência: Cobra Tower MAX DPS v2](#pacote-de-referência-cobra-tower-max-dps-v2)
+- [Scripts disponíveis](#scripts-disponíveis)
+- [Uso rápido](#uso-rápido)
+- [Teste local seguro](#teste-local-seguro)
+- [Estrutura do repositório](#estrutura-do-repositório)
+- [Manifesto de origem](#manifesto-de-origem)
+- [Blocos de prioridade](#blocos-de-prioridade)
+- [Fontes e proveniência](#fontes-e-proveniência)
+- [Segurança operacional](#segurança-operacional)
+- [Contribuição](#contribuição)
+- [Compatibilidade](#compatibilidade)
+- [Aviso legal](#aviso-legal)
+- [Licença](#licença)
 
 ---
 
@@ -32,6 +62,8 @@ O projeto segue uma política de **evidência antes de implementação**. Nenhum
 > [!IMPORTANT]
 > Scripts de configuração terminam com CaveBot, TargetBot, AttackBot e HealBot desligados. A ativação ocorre manualmente e por etapas.
 
+---
+
 ## Estado atual
 
 | Maturidade | Pacote | Estado | Próxima ação |
@@ -42,6 +74,8 @@ O projeto segue uma política de **evidência antes de implementação**. Nenhum
 | **M0** | Outras hunts e quests | Backlog orientado por evidência | Selecionar pela qualidade das fontes |
 
 A matriz completa está em [`docs/CATALOG.md`](docs/CATALOG.md).
+
+---
 
 ## O que está incluído
 
@@ -71,6 +105,8 @@ A matriz completa está em [`docs/CATALOG.md`](docs/CATALOG.md).
 - critérios de entrada e saída por prioridade;
 - separação entre referência, adaptação, teste e release.
 
+---
+
 ## O que o projeto não faz
 
 - não inventa waypoints ou diálogos de NPC;
@@ -79,6 +115,8 @@ A matriz completa está em [`docs/CATALOG.md`](docs/CATALOG.md).
 - não armazena credenciais, tokens, IPs privados ou dumps reais;
 - não automatiza escolhas irreversíveis de quests sem checkpoint manual;
 - não ativa bots automaticamente após a instalação.
+
+---
 
 ## Pipeline de portabilidade
 
@@ -97,6 +135,8 @@ flowchart LR
     K --> L[Release versionada]
 ```
 
+---
+
 ## Modelo de maturidade
 
 | Nível | Nome | Critério resumido |
@@ -111,6 +151,8 @@ flowchart LR
 | M7 | Release | Pacote versionado, checksums e notas publicados |
 
 Detalhes e critérios: [`docs/PRIORITY_BLOCKS.md`](docs/PRIORITY_BLOCKS.md).
+
+---
 
 ## Pacote de referência: Cobra Tower MAX DPS v2
 
@@ -137,6 +179,8 @@ A Cobra Tower é o pacote operacional mais maduro do projeto. A adaptação incl
 | 5 | Alvo isolado, HP ≥ 30% | Ultimate Energy Strike | 30,5 s |
 | 6 | Alvo restante | Sudden Death Rune | 2 s |
 
+---
+
 ## Scripts disponíveis
 
 | Script | Finalidade |
@@ -145,6 +189,8 @@ A Cobra Tower é o pacote operacional mais maduro do projeto. A adaptação incl
 | [`Test-MarolaOTClientMatrix.ps1`](scripts/windows/vbot/Test-MarolaOTClientMatrix.ps1) | Testa inicialização do cliente com configurações isoladas |
 | [`Restore-VBotCoreConfigs.ps1`](scripts/windows/vbot/Restore-VBotCoreConfigs.ps1) | Restaura AttackBot, HealBot e Supplies da quarentena |
 | [`Test-VBotJson.ps1`](scripts/windows/vbot/Test-VBotJson.ps1) | Valida JSON, schema básico e estado dos módulos |
+
+---
 
 ## Uso rápido
 
@@ -179,7 +225,7 @@ Set-ExecutionPolicy -Scope Process Bypass -Force
 O caminho padrão é:
 
 ```text
-C:\Users\Samurai\AppData\Roaming\marolaot\marolaot\marolaot\bot\vBot_4.8
+%APPDATA%\marolaot\marolaot\marolaot\bot\vBot_4.8
 ```
 
 Outro perfil pode ser informado explicitamente:
@@ -188,6 +234,8 @@ Outro perfil pode ser informado explicitamente:
 .\scripts\windows\vbot\Set-CobraTowerMaxDpsV2.ps1 `
   -ProfilePath "C:\caminho\para\vBot_4.8"
 ```
+
+---
 
 ## Teste local seguro
 
@@ -208,6 +256,8 @@ Sequência recomendada:
 4. verificar runas, waves, cooldowns e cura;
 5. desligar os módulos;
 6. testar CaveBot apenas em uma etapa posterior.
+
+---
 
 ## Estrutura do repositório
 
@@ -237,6 +287,8 @@ MarolaOT-Scripts/
 └── README.md
 ```
 
+---
+
 ## Manifesto de origem
 
 Todo novo pacote deve possuir um `source-manifest.json` compatível com:
@@ -254,6 +306,8 @@ O manifesto registra:
 - mudanças feitas na adaptação;
 - evidências de teste;
 - requisitos de backup, rollback e módulos desligados.
+
+---
 
 ## Blocos de prioridade
 
@@ -283,6 +337,8 @@ Selecionar novas hunts pela completude e qualidade das referências, não apenas
 
 A execução detalhada está em [`docs/PRIORITY_BLOCKS.md`](docs/PRIORITY_BLOCKS.md).
 
+---
+
 ## Fontes e proveniência
 
 O projeto utiliza três classes de referência:
@@ -296,6 +352,8 @@ O inventário auditável está em [`docs/research/SOURCE_REGISTRY.md`](docs/rese
 > [!WARNING]
 > A licença MIT deste repositório cobre o conteúdo original do MarolaOT-Scripts. Código, rotas e dados provenientes de terceiros permanecem sujeitos às licenças e termos de suas respectivas fontes.
 
+---
+
 ## Segurança operacional
 
 - feche o cliente antes de executar scripts de alteração;
@@ -308,6 +366,8 @@ O inventário auditável está em [`docs/research/SOURCE_REGISTRY.md`](docs/rese
 - preserve os diretórios de backup até concluir o rollback testado.
 
 Consulte [`SECURITY.md`](SECURITY.md) para reportar problemas de forma responsável.
+
+---
 
 ## Contribuição
 
@@ -325,6 +385,8 @@ Antes de abrir um pull request:
 
 Leia [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
+---
+
 ## Compatibilidade
 
 | Componente | Alvo atual |
@@ -338,11 +400,15 @@ Leia [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 Compatibilidade com outros clientes ou servidores não é presumida. IDs, spells, NPCs, storages, coordenadas e cooldowns podem variar.
 
+---
+
 ## Aviso legal
 
 Este é um projeto independente para administração e automação do ambiente MarolaOT. Não possui afiliação oficial com CipSoft, Tibia, OTCv8 ou autores de repositórios comunitários citados. Marcas e conteúdos de terceiros pertencem aos respectivos proprietários.
 
 O uso de automações deve respeitar as regras do servidor em que forem executadas.
+
+---
 
 ## Licença
 
@@ -355,4 +421,14 @@ Materiais externos mantêm suas próprias licenças e devem ser tratados conform
 <div align="center">
   <strong>MarolaOT Scripts</strong><br>
   Evidência antes da automação. Backup antes da mudança. Rollback antes da confiança.
+</div>
+
+---
+
+<div align="center">
+
+**Precisa de algo construído, protegido ou mantido no ar?** → [samurai@n3xus.dev](mailto:samurai@n3xus.dev) · [n3xus.dev](https://n3xus.dev)
+
+MIT © Thiago "Samurai" Rangel · [N3XUS](https://n3xus.dev)
+
 </div>

@@ -2,11 +2,11 @@
 param(
     [Parameter()]
     [ValidateNotNullOrEmpty()]
-    [string]$ProfilePath = "C:\Users\Samurai\AppData\Roaming\marolaot\marolaot\marolaot\bot\vBot_4.8",
+    [string]$ProfilePath = "$env:APPDATA\marolaot\marolaot\marolaot\bot\vBot_4.8",
 
     [Parameter()]
     [ValidateScript({ Test-Path -LiteralPath $_ })]
-    [string]$ExecutablePath = "C:\Users\Samurai\AppData\Local\Programs\MarolaOT.bak-20260701-032850\MarolaOT.exe",
+    [string]$ExecutablePath = "$env:LOCALAPPDATA\Programs\MarolaOT\MarolaOT.exe",
 
     [Parameter()]
     [ValidateRange(3, 30)]
